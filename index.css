@@ -1,0 +1,136 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 15px 30px;
+  background-color: #f8f9fa; /* light background */
+  color: #333;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+}
+
+/* Change navbar background on hover */
+.navbar:hover {
+  background-color: #e2e6ea; /* slightly darker on hover */
+}
+
+/* Brand / Logo */
+.navbar .brand {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #333;
+}
+
+/* Nav links container */
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  padding: 8px 15px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+  background-color: #fff; /* links in boxes */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Hover effect on links */
+.navbar a:hover {
+  background-color: #2563eb; /* blue box */
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transform: translateY(-2px);
+}
+
+/* Active link */
+.navbar a.active {
+  background-color: #1d4ed8; /* darker blue */
+  color: #fff;
+  font-weight: 600;
+}
+.contact-container{
+  align-items: center;
+  gap: 50px;
+  position: relative;
+  height: 100vh;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e0f7fa 100%);
+
+
+
+
+
+}
+.contact-form{
+display: flex;
+flex-direction: column;
+gap: 50px;
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+
+}
+
+.contact-input{
+  background: white;
+  border-radius: 5px;
+  border: 1px solid black;
+  padding: 10px;
+}
+
+.btn{
+  background-color: #567de8;
+  border-radius: 5px;
+  color:white;
+  width: 70%;
+
+  
+}
+
+.login-form{
+  position: relative;
+  height: 100vh;
+  
+}
+
+.div-form{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  height: 50%;
+  background-color: beige;
+  width: 30%;
+
+  
+}
+
+.form-content{
+  margin-top: 150px;
+  margin-left: 70px;
+}
+
+.password-content{
+  margin-top: 20px;
+}

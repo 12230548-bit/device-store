@@ -1,0 +1,161 @@
+/* UL and LI styling */
+ul {
+  list-style: none; /* remove default bullets */
+  padding: 0;
+  margin: 0 auto;
+  max-width: 600px; /* center the list */
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f6f9fb;
+  padding: 15px 20px;
+  margin: 10px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+li div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Delete button */
+.delete-btn {
+  background-color: #ffd6d6; /* light red / pinkish */
+  border: 1px solid #ff4d4f; /* slightly darker border */
+  color: #a80000;             /* dark red text for contrast */
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.delete-btn:hover {
+  background-color: #ffb3b3; /* a bit brighter on hover */
+  transform: translateY(-2px);
+}
+
+/* Edit button (green version of delete button) */
+.edit-btn {
+  background-color: #d6ffd6; /* light green */
+  border: 1px solid #4CAF50; /* green border */
+  color: #1a6600;             /* dark green text */
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.edit-btn:hover {
+  background-color: #b3ffb3; /* slightly brighter on hover */
+  transform: translateY(-2px);
+}
+
+/* Save button (green, like edit but darker) */
+.save-btn {
+  background-color: #4CAF50; /* medium green */
+  border: 1px solid #388E3C; /* darker green border */
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.save-btn:hover {
+  background-color: #45a049; /* slightly darker on hover */
+  transform: translateY(-2px);
+}
+
+/* Cancel button (orange) */
+.cancel-btn {
+  background-color: #ffd6b3; /* light orange */
+  border: 1px solid #ff9800; /* orange border */
+  color: #a65c00;             /* dark orange text */
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.cancel-btn:hover {
+  background-color: #ffb366; /* slightly darker on hover */
+  transform: translateY(-2px);
+}
+
+/* Device item card */
+.device-item {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  background-color: #fff;
+}
+
+/* Edit section with inputs/buttons */
+.edit-section {
+  margin-top: 6px;
+  display: flex;
+  gap: 8px;
+}
+
+/* Total + Sort box (same width as li) */
+.total-sort-box {
+  width: 100%;
+  max-width: 600px;          /* same as ul max-width */
+  margin: 20px auto 0 auto;  /* center horizontally with top margin */
+  padding: 15px;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Sort button */
+.sort-btn {
+  padding: 6px 14px;
+  border-radius: 5px;
+  border: none;
+  background-color: #2196F3;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.sort-btn:hover {
+  background-color: #1976D2;
+}
+
+
+.buy-button:hover{
+    background-color: #1976D2;
+    transition: background-color 0.2s ease;
+}
+
+.buy-button {
+  background-color: #2196F3;
+  padding: 10px 20px;
+  font-size: 15px;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  border-radius: 5px;
+  color:rgb(255, 255, 255)
+}
+
